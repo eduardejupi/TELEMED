@@ -1,0 +1,45 @@
+# === Cartelle sensibili (slide universitarie) ===
+Documentazione_Lab/
+lab1/
+lab2/
+lab3/
+lab4/
+lab5/
+
+# === File estratti dai PDF (contengono testo delle slide) ===
+extracted_docs.txt
+lab5_extracted.txt
+
+# === Script di estrazione temporanei ===
+extract.py
+extract_lab5.py
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Virtual Environment ===
+venv/
+.env/
+env/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Streamlit ===
+.streamlit/
